@@ -9,8 +9,11 @@ HTML5
 📚 Conceitos praticados
 
 Estrutura de tabelas
+
 Mesclagem de colunas com colspan
+
 Mesclagem de linhas com rowspan
+
 Organização de dados em tabelas
 
 🖼️ Preview do Projeto
